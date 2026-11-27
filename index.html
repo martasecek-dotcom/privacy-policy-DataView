@@ -76,7 +76,7 @@
   <!-- ===================== ČESKY ===================== -->
   <section id="cs" lang="cs">
     <h1>Zásady ochrany soukromí: DataView – Sensor Dashboard</h1>
-    <p class="meta">Platné od 15. 11. 2026 · Aplikace DataView – Sensor Dashboard pro Android (ID balíčku <code>cz.palla.dataview</code>)</p>
+    <p class="meta">Platné od 27. 11. 2026 · Aplikace DataView – Sensor Dashboard pro Android (ID balíčku <code>cz.palla.dataview</code>)</p>
 
     <p>
       DataView – Sensor Dashboard je aplikace pro zobrazování a ukládání časových dat (měření) ze služeb, které si
@@ -105,7 +105,7 @@
       <li>stažená měření a historie hodnot, poznámky a události,</li>
       <li>nastavení zdrojů dat, zařízení a veličin, přehledy a widgety, nastavení aplikace (jazyk, vzhled apod.),</li>
       <li>API klíče (včetně Write API Key pro odesílání dat) a přihlašovací údaje ke zdrojům dat – ukládají se do zabezpečeného úložiště systému Android,</li>
-      <li>stav PRO verze (zda byl nákup dokončen), pomocné počítadlo používání pro nabídku reklamy a příznak, zda jsou PRO prvky pozastavené.</li>
+      <li>stav PRO verze (zda byl nákup dokončen), pomocné počítadlo používání pro nabídku reklamy, příznak, zda jsou PRO prvky pozastavené, a příznak, zda Google Play označil uživatele za nezletilého (viz oddíl 10).</li>
     </ul>
     <p>
       Odinstalováním aplikace nebo vymazáním jejích dat v systému Android se tyto údaje odstraní.
@@ -174,7 +174,7 @@
       „Možnosti soukromí a reklam“.
       Reklamní identifikátor můžete v Androidu resetovat nebo smazat v Nastavení → Google → Reklamy.
       Více: <a href="https://policies.google.com/technologies/ads" rel="noopener">policies.google.com/technologies/ads</a>.
-      PRO verze reklamy nezobrazuje.
+      PRO verze reklamy nezobrazuje. Uživatelům, které Google Play označí za nezletilé, se reklamy nenabízejí ani nenačítají (viz oddíl 10).
     </p>
     <p>
       <strong>Uživatelé v USA:</strong> pokud žijete ve státě USA, jehož zákon o ochraně soukromí to upravuje
@@ -215,8 +215,17 @@
       reklamu (viz oddíl 6). Za uplatnění těchto práv vás nikdo nebude diskriminovat.
     </p>
 
-    <h2>10. Děti</h2>
+    <h2>10. Děti a věkové pásmo</h2>
     <p>Aplikace není určena dětem a nezjišťujeme záměrně údaje od dětí.</p>
+    <p>
+      V regionech, kde to vyžaduje zákon o ověřování věku (např. Kalifornie, Brazílie), aplikace od Google Play
+      (Play Age Signals API) získá pouze <strong>věkové pásmo</strong> uživatele (např. 13–15, 16–17, 18+) –
+      nikoli datum narození ani jiné osobní údaje. Pásmo se zpracovává jen v zařízení; aplikace si uloží pouze příznak,
+      zda jde o nezletilého, a <strong>nikam ho neodesílá</strong>, nepoužívá ho pro analytiku, marketing ani profilování.
+      Slouží výhradně k ochraně nezletilých: těm aplikace nenabízí ani nenačítá reklamy a PRO prvky jim odemkne
+      pouze nákup PRO verze. Nákup přes Google Play u nezletilých může podle pravidel Google a místních zákonů
+      vyžadovat souhlas rodiče; ten zajišťuje Google Play.
+    </p>
 
     <h2>11. Změny zásad</h2>
     <p>
@@ -229,7 +238,7 @@
   <!-- ===================== ENGLISH ===================== -->
   <section id="en" lang="en">
     <h1>Privacy Policy: DataView – Sensor Dashboard</h1>
-    <p class="meta">Effective 15 November 2026 · DataView – Sensor Dashboard Android app (package ID <code>cz.palla.dataview</code>)</p>
+    <p class="meta">Effective 27 November 2026 · DataView – Sensor Dashboard Android app (package ID <code>cz.palla.dataview</code>)</p>
 
     <p>
       DataView – Sensor Dashboard is an app for viewing and storing time-series data (measurements) from services that
@@ -258,7 +267,7 @@
       <li>downloaded measurements and value history, notes and events,</li>
       <li>data source, device and field settings, dashboards and widgets, app settings (language, theme, etc.),</li>
       <li>API keys (including the Write API Key used for sending data) and credentials for your data sources – kept in Android's secure storage,</li>
-      <li>PRO status (whether the purchase was completed), a usage counter used for the ad offer and a flag showing whether the PRO elements are paused.</li>
+      <li>PRO status (whether the purchase was completed), a usage counter used for the ad offer, a flag showing whether the PRO elements are paused, and a flag showing whether Google Play identified the user as a minor (see section 10).</li>
     </ul>
     <p>
       Uninstalling the app or clearing its data in Android removes this data.
@@ -327,7 +336,7 @@
       "Privacy and ad options".
       You can reset or delete the advertising ID in Android under Settings → Google → Ads.
       More: <a href="https://policies.google.com/technologies/ads" rel="noopener">policies.google.com/technologies/ads</a>.
-      The PRO version shows no ads.
+      The PRO version shows no ads. Users whom Google Play identifies as minors are neither offered nor loaded ads (see section 10).
     </p>
     <p>
       <strong>Users in the United States:</strong> if you live in a US state whose privacy law provides for it
@@ -369,8 +378,17 @@
       exercising these rights.
     </p>
 
-    <h2>10. Children</h2>
+    <h2>10. Children and age range</h2>
     <p>The app is not intended for children and we do not knowingly collect data from children.</p>
+    <p>
+      In regions where an age assurance law requires it (e.g. California, Brazil), the app receives from Google Play
+      (Play Age Signals API) only the user's <strong>age range</strong> (e.g. 13–15, 16–17, 18+) – not a date of birth
+      or any other personal data. The range is processed on the device only; the app stores just a flag saying whether
+      the user is a minor, <strong>does not send it anywhere</strong> and does not use it for analytics, marketing or
+      profiling. It is used solely to protect minors: they are neither offered nor loaded ads, and the PRO elements
+      are unlocked for them only by purchasing the PRO version. Under Google's rules and local laws, a purchase
+      through Google Play by a minor may require parental approval; this is handled by Google Play.
+    </p>
 
     <h2>11. Changes to this policy</h2>
     <p>
